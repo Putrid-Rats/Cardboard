@@ -153,7 +153,7 @@ Przycisk **Lista kart** w lobby pokazuje wszystkie karty wybranej talii z koszte
 | Akcja | Sterowanie |
 |---|---|
 | Rozglądanie się | Mysz |
-| Widok stołu (zagrywanie i atakowanie kartami) | TODO: klawisz przypisany do `IA_TableView` w `IMC_MouseLook` |
+| Widok stołu (zagrywanie i atakowanie kartami) | Spacja i Mysz |
 | Zagranie karty | Przeciągnięcie karty z ręki na stół |
 | Atak | Przeciągnięcie od swojej karty do celu (strzałka celowania) |
 | Menu pauzy | Esc |
@@ -197,9 +197,8 @@ Serwer jest autorytatywny — klient wysyła tylko prośby (RPC), a serwer je we
 |---|---|---|
 | Model karty, grafiki kart | Wykonane przez zespół (Maria N., Olga J.) | Własne |
 | Model zaułka (poziom rozgrywki), skrzynie | Wykonane przez zespół (Maria N.) | Własne |
-| Kontener na śmieci, worki i sterty śmieci, skrzynka elektryczna | Fab.com — TODO: nazwy pakietów | Fab Standard License |
 | Dźwięki przycisków i otwierania kartonu | Freesound.org, użytkownik *newagesoup*: „hit tap strike cardboard box 13 times” (pocięty na pojedyncze dźwięki) — TODO: link | TODO: licencja ze strony dźwięku (CC0 / CC BY) |
-| Tekstury kartonu w interfejsie | TODO: nazwa strony | TODO: licencja (darmowe) |
+| Tekstury kartonu w interfejsie | https://resourceboy.com/textures/cardboard-textures/ | TODO: licencja (darmowe) |
 | Czcionka **Permanent Marker** | Font Diner, Google Fonts | Apache License 2.0 |
 | Zawartość szablonów UE (m.in. materiały silnika) | Epic Games | Licencja Unreal Engine |
 | Model śmietnika | Sketchfab.com użytkownik *YJ_* "dumpster" https://sketchfab.com/3d-models/dumpster-989ea7f01b924859b3484ee27103e8d9 
